@@ -37,6 +37,8 @@ Currently working toward Microsoft Azure certifications while applying for IT Su
 ## 💻 Featured Labs
 #### Azure Labs (AZ-104)
 
+Hands-on Azure administration performed primarily through Azure CLI and Infrastructure as Code practices rather than portal-only configuration.
+
 - [Azure Governance with RBAC & Azure Policy](https://github.com/Ozod-Cloud/Lab-az-104-governance-cli)
 
 Implemented Azure governance controls using Azure CLI, including RBAC role assignments, custom roles, and Azure Policy management.
