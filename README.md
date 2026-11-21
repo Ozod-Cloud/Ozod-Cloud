@@ -1,29 +1,52 @@
-# Hi there 👋 I'm Ozod — IT Support Professional & Aspiring Microsoft Azure Cloud Engineer
+# Ozod
+Microsoft 365 Administrator Expert | CompTIA A+ | Azure Administrator (AZ-104 In Progress)
 
-Welcome to my GitHub! I'm building a career in IT infrastructure and cloud computing, with a long-term goal of becoming a Microsoft Azure Cloud Architect. This profile documents my certifications, hands-on labs, and practical projects as I progress through my career roadmap.
+**IT professional with Microsoft 365 Administrator Expert, MD-102 and CompTIA A+ certifications. Currently building hands-on Azure projects and preparing for AZ-104, with a long-term goal of becoming an Azure Solutions Architect.**
 
 ---
+**🎯 Career Path**
 
-## 🎯 Career Path
-
-CompTIA A+ → MD-102 → AZ-900 → AZ-104 → AZ-305
+CompTIA A+
+↓
+MD-102
+↓
+MS-102
+↓
+AZ-104 (In Progress)
+↓
+AZ-305
 
 Currently working toward Microsoft Azure certifications while applying for IT Support and Junior Cloud roles in London.
 
----
+## Certifications
 
-## 📜 Certifications
+✅ Microsoft 365 Administrator Expert
 
-- ✅ CompTIA A+
-- ✅ Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)
-- ✅ Google Cybersecurity Professional Certificate
-- ✅ Digital Skills Level 1 – Newham College London
-- 🔄 AZ-900: Microsoft Azure Fundamentals — in progress
-- 🔄 AZ-104: Microsoft Azure Administrator — planned
+✅ Endpoint Administrator Associate (MD-102)
+
+✅ CompTIA A+
+
+✅ Google Cybersecurity Professional Certificate
+
+✅ Newham College London - Digital Skills Level 1
+
+🔄 AZ-104 Azure Administrator Associate (In Progress)
 
 ---
 
 ## 💻 Featured Labs
+#### Azure Labs (AZ-104)
+
+- [Azure Governance with RBAC & Azure Policy](https://github.com/Ozod-Cloud/Lab-az-104-governance-cli)
+
+- [Infrastructure as Code with ARM Templates & Bicep](https://github.com/Ozod-Cloud/az104-arm-templates)
+
+- [Azure Virtual Networking](https://github.com/Ozod-Cloud/az104-virtual-networking)
+
+- [Azure Inter-Site Connectivity](https://github.com/Ozod-Cloud/az104-intersite-connectivity)
+
+#### Microsoft 365 & MD-102 Labs
+
 
 ### 🔹 [Microsoft Entra ID User Management](https://github.com/Ozod-Cloud/lab-entra-id-user-management)
 Created and managed user accounts in Microsoft Entra ID using both the admin center and PowerShell scripting (`New-MgUser`, `Get-MgUser`).
@@ -41,28 +64,44 @@ Enrolled and managed Windows devices in Microsoft Intune, including automatic en
 Created, deployed, and modified device configuration policies for Windows 11 endpoints using Microsoft Intune — including Windows Defender exclusions, Settings restrictions, and post-deployment policy validation aligned with MD-102.
 ---
 
-## 🛠️ Skills & Interests
 
-- Operating Systems: Windows 10/11, Windows Server (fundamentals)
-- Cloud & Endpoint Management: Microsoft Intune, Microsoft Entra ID (Azure AD), Endpoint Compliance Policies
-- Identity & Access: Multi-Factor Authentication (MFA), Conditional Access, Hybrid Identity
-- Networking: TCP/IP, DNS, DHCP, Network Troubleshooting
-- Productivity & Collaboration: Microsoft 365, Microsoft Office
-- Support Tools: Remote Support, Hardware Diagnostics, Ticketing & Troubleshooting
+## 🔧 Core Skills
 
+✅ Microsoft Azure
+
+✅ Microsoft 365
+
+✅ Microsoft Entra ID
+
+✅ Microsoft Intune
+
+✅ Azure Networking (VNet, NSG, ASG, Peering, UDR, DNS)
+
+✅ Azure RBAC & Azure Policy
+
+✅ ARM Templates & Bicep
+
+✅ Azure CLI
+
+✅ PowerShell
+
+✅ Bash
+
+✅ Git & GitHub
+
+✅ Windows 10/11 & Windows Server
 ---
 
-## 🎯 Current Goals
+## 🎯 Current Goals 
 
-- Complete AZ-900 (Microsoft Azure Fundamentals)
-- Build hands-on Azure infrastructure labs (VMs, networking, identity)
-- Secure a first role in IT Support or Junior Cloud Support in London
-- Progress toward AZ-104 and long-term Azure Cloud Architect certification path
-
+- Pass AZ-104 Azure Administrator Associate
+- Build Production-Ready Azure Labs
+- Learn Terraform & Infrastructure as Code (IaC)
+- Implement CI/CD with GitHub Actions
+- Earn AZ-305 Azure Solutions Architect Expert
 ---
 
 ## 📫 Contact
 
-Email: jumaevozod18@gmail.com 
 Location: London, UK
-LinkedIn: [Ozod Jumaev](https://www.linkedin.com/in/ozod-jumaev-65487338a)
+LinkedIn: https://www.linkedin.com/in/ozod-jumaev
