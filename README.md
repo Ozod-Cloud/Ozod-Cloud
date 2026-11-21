@@ -39,11 +39,16 @@ Currently working toward Microsoft Azure certifications while applying for IT Su
 
 - [Azure Governance with RBAC & Azure Policy](https://github.com/Ozod-Cloud/Lab-az-104-governance-cli)
 
+Implemented Azure governance controls using Azure CLI, including RBAC role assignments, custom roles, and Azure Policy management.
 - [Infrastructure as Code with ARM Templates & Bicep](https://github.com/Ozod-Cloud/az104-arm-templates)
 
+Provisioned and managed Azure resources using ARM Templates and Bicep while applying Infrastructure as Code (IaC) practices.
 - [Azure Virtual Networking](https://github.com/Ozod-Cloud/az104-virtual-networking)
 
+Configured VNets, NSGs, ASGs, DNS settings, and VNet Peering using Azure CLI to build secure and scalable network architectures.
 - [Azure Inter-Site Connectivity](https://github.com/Ozod-Cloud/az104-intersite-connectivity)
+
+Built hybrid and inter-site connectivity scenarios using Azure CLI, focusing on network integration and secure communication between environments.
 
 #### Microsoft 365 & MD-102 Labs
 
