@@ -52,6 +52,30 @@ Configured VNets, NSGs, ASGs, DNS settings, and VNet Peering using Azure CLI to 
 
 Built hybrid and inter-site connectivity scenarios using Azure CLI, focusing on network integration and secure communication between environments.
 
+- [Network Traffic Management](https://github.com/Ozod-Cloud/az104-network-traffic-management)
+
+Deployed Azure Load Balancer and Application Gateway with path-based routing using Azure CLI and Bicep.
+
+- [Azure Storage](https://github.com/Ozod-Cloud/az104-azure-storage)
+
+Configured storage accounts with RA-GRS, network rules, lifecycle management, immutable blobs, SAS tokens and Azure Files.
+
+- [Virtual Machines & Scale Sets](https://github.com/Ozod-Cloud/az104-virtual-machines)
+
+Deployed zone-resilient VMs, resized VMs and disks, and built VM Scale Sets with CPU-based autoscaling.
+
+- [Web Apps & Containers](https://github.com/Ozod-Cloud/az104-web-apps-containers)
+
+Deployed App Service with staging slots and autoscale, Azure Container Instances and Azure Container Apps.
+
+- [Data Protection](https://github.com/Ozod-Cloud/az104-data-protection)
+
+Configured Azure Backup, backup policies and Site Recovery; resolved an Azure Policy deployment block.
+
+- [Monitoring](https://github.com/Ozod-Cloud/az104-monitoring)
+
+Configured Azure Monitor, Log Analytics (KQL), action groups, activity log alerts and alert processing rules.
+
 #### Microsoft 365 & MD-102 Labs
 
 
